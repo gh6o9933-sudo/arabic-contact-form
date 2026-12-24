@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7ff">
+  <meta name="description" content="نموذج تواصل عربي بتصميم بسيط وأنيق.">
+  <title>تواصل معنا</title>
+  <style>
+    :root{color-scheme:light;--ink:#18233f;--muted:#68738b;--purple:#6558d3;--line:#e5e8f1}
+    *{box-sizing:border-box}
+    body{min-height:100vh;margin:0;padding:40px 18px;display:grid;place-items:center;color:var(--ink);background:radial-gradient(ellipse at 12% 12%,rgba(123,109,229,.14),transparent 32%),radial-gradient(ellipse at 88% 90%,rgba(99,190,190,.13),transparent 30%),#f5f7ff;font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+    .page{width:min(100%,560px)}
+    .brand{display:flex;justify-content:center;align-items:center;gap:9px;margin-bottom:20px;color:#5548c3;font-size:14px;font-weight:700}
+    .mark{display:grid;width:34px;height:34px;place-items:center;border-radius:11px;color:white;background:linear-gradient(145deg,#8374ea,#5548c3);box-shadow:0 5px 14px #5648c33d}
+    .card{padding:clamp(24px,6vw,42px);border:1px solid #e5e8f1d9;border-radius:24px;background:white;box-shadow:0 22px 60px #232e5617}
+    header{margin-bottom:26px;text-align:center}h1{margin:0 0 7px;font-size:clamp(27px,5vw,34px)}header p{margin:0;color:var(--muted);font-size:15px}
+    .field{margin-bottom:18px}.field label,legend{display:block;margin-bottom:7px;font-size:14px;font-weight:700}
+    input[type=text],input[type=email],textarea{width:100%;border:1px solid var(--line);border-radius:12px;outline:none;background:#fcfcfe;color:var(--ink);font:inherit;font-size:15px;transition:.2s}
+    input[type=text],input[type=email]{height:49px;padding:0 14px}textarea{min-height:125px;padding:12px 14px;resize:vertical}input::placeholder,textarea::placeholder{color:#a0a7b8}
+    input[type=text]:focus,input[type=email]:focus,textarea:focus{border-color:var(--purple);background:white;box-shadow:0 0 0 4px #6558d31c}
+    fieldset{min-width:0;margin:0 0 18px;padding:0;border:0}.choices{display:flex;gap:10px;flex-wrap:wrap}.choice{display:flex;min-height:43px;align-items:center;gap:8px;padding:7px 14px;border:1px solid var(--line);border-radius:11px;background:#fcfcfe;color:#424e67;cursor:pointer;font-size:14px}.choice input{width:16px;height:16px;margin:0;accent-color:var(--purple)}
+    button{display:flex;width:100%;min-height:51px;align-items:center;justify-content:center;gap:9px;margin-top:23px;border:0;border-radius:12px;color:white;background:linear-gradient(100deg,#7668e3,#574ac5);box-shadow:0 8px 18px #574ac538;cursor:pointer;font:inherit;font-size:15px;font-weight:700;transition:transform .2s}button:hover{transform:translateY(-1px)}button:focus-visible{outline:3px solid #b9b2ff;outline-offset:3px}
+    .note{display:flex;gap:8px;margin:16px 0 0;color:var(--muted);font-size:12px}.note svg{flex:none;margin-top:3px;color:#637294}.feedback{margin:12px 0 0;color:#5144bd;font-size:13px;text-align:center}.feedback:empty{display:none}footer{margin-top:18px;color:#818ba0;font-size:12px;text-align:center}
+    @media(max-width:420px){body{padding:26px 14px}.card{border-radius:19px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="brand"><span class="mark" aria-hidden="true">✉</span><span>نحن هنا للاستماع إليك</span></div>
+    <section class="card" aria-labelledby="title">
+      <header><h1 id="title">تواصل معنا</h1><p>يسعدنا سماع رأيك أو الإجابة عن استفساراتك</p></header>
+      <form id="contact-form">
+        <div class="field"><label for="username">الاسم</label><input type="text" id="username" name="username" autocomplete="name" placeholder="اكتب اسمك" required></div>
+        <div class="field"><label for="email">البريد الإلكتروني</label><input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" required></div>
+        <fieldset><legend>الجنس <span style="color:#68738b;font-weight:400">(اختياري)</span></legend><div class="choices"><label class="choice" for="male"><input type="radio" id="male" name="gender" value="male"> ذكر</label><label class="choice" for="female"><input type="radio" id="female" name="gender" value="female"> أنثى</label></div></fieldset>
+        <div class="field"><label for="message">رسالتك</label><textarea id="message" name="message" placeholder="اكتب رسالتك هنا..." required></textarea></div>
+        <button type="submit"><span>إرسال الرسالة</span><span aria-hidden="true">➜</span></button>
+        <p class="note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.2 7 10 4-1.8 7-5.5 7-10V6l-7-3Z" stroke="currentColor" stroke-width="1.7"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>هذه نسخة للعرض فقط. لن تُرسل المعلومات أو تُحفظ عند الضغط على زر الإرسال.</span></p>
+        <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <footer>تصميم بسيط وواضح على جميع الأجهزة</footer>
+  </main>
+  <script>document.getElementById('contact-form').addEventListener('submit',function(event){event.preventDefault();document.getElementById('feedback').textContent='شكرًا لتجربة النموذج! هذه النسخة لا تحفظ البيانات ولا ترسلها.';});</script>
+</body>
+</html>
